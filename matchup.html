@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+  <head>
+    <link rel="stylesheet" href="css/styles.css" />
+    <script defer src="js/data/matchups.js"></script>
+    <script defer src="js/components/navbar.js"></script>
+    <script defer src="js/components/matchup-page.js"></script>
+    <script defer src="js/components/modal.js"></script>
+  </head>
+  <body>
+    <site-navbar></site-navbar>
+    <site-modal id="deckModal">
+      <template>
+        <img
+          src="css/current-60.JPG"
+          alt="Deck List"
+          style="width: 100%; max-width: none"
+        />
+      </template>
+    </site-modal>
+
+    <matchup-page></matchup-page>
+  </body>
+</html>
