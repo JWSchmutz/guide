@@ -93,26 +93,26 @@ customElements.define(
           src="https://images.scrydex.com/pokemon/me5-46/large"
           alt="Drilbur"
         />
+        
+        <img
+        class='card-img'
+        src="https://images.pokemontcg.io/sv5/113_hires.png"
+        alt="Beldum"
+        />
+        
+        <img
+        class='card-img'
+        src="https://images.pokemontcg.io/zsv10pt5/67_hires.png"
+        alt="Genesect"
+        />
+        
+        <img
+        class='card-img'
+        src="https://images.scrydex.com/pokemon/me2pt5-142/large"
+        alt="Fezindipiti ex"
+        />
         <img
         class='card-img' src="https://images.pokemontcg.io/me2/27_hires.png" alt="Piplup" />
-
-        <img
-        class='card-img'
-          src="https://images.pokemontcg.io/sv5/113_hires.png"
-          alt="Beldum"
-        />
-
-        <img
-        class='card-img'
-          src="https://images.pokemontcg.io/zsv10pt5/67_hires.png"
-          alt="Genesect"
-        />
-
-        <img
-        class='card-img'
-          src="https://images.scrydex.com/pokemon/me2pt5-142/large"
-          alt="Fezindipiti ex"
-        />
 
         <img
         class='card-img'
@@ -143,13 +143,16 @@ customElements.define(
         <li>
           It is sometimes better to hold an Energy in hand than attach it if you
           only have one available, unless the attachment immediately advances
-          your board or is likely to be reokay placed next turn through prizes or
+          your board or is likely to be replaced next turn through prizes or
           Fezandipiti ex.
         </li>
 
         <li>
           Often better to use energy recycler for 3ish energy than to wait for 5 and have the card get shuffled back into your deck.
         </li>
+
+                <li>
+We have moved Piplup lower in starter priority because you either don't want it or it is very important in a matchup.  Obviously if you don't have a supporter or drillbur, it is a good starter.        </li>
       </ul>
     </div>
       `;
